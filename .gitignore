@@ -1,0 +1,15 @@
+# Ignorar clases compiladas
+*.class
+
+# Carpetas que no deben subirse
+/out/
+build/
+target/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
